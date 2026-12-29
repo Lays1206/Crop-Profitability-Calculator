@@ -3,6 +3,7 @@ services:
     plan: free
     name: backend
     runtime: python
+    rootDir: backend
     buildCommand: './build.sh'
     startCommand: 'python -m gunicorn backend.asgi:application -k uvicorn.workers.UvicornWorker'
     envVars:
