@@ -53,6 +53,8 @@ class GoldPerDayList(generics.ListAPIView):
         fertilizer_type = self.request.query_params.get('fertilizer')
 
         try:
+            if fertilizer_type == "null":
+                fertilizer_type = None
             quality = FertilizerQualityChance.objects.get(fertilizer__type=fertilizer_type, farming_level=farming_level)
         except FertilizerQualityChance.DoesNotExist:
             raise ValidationError({"detail": f"Invalid farming_level '{farming_level}' or "
