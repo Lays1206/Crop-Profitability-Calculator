@@ -91,12 +91,11 @@ function Home() {
                     <h3>Assumptions and Limitations</h3>
                     <p>
                         There are a few things that are important to note about the way data is interpreted by the models and API. For one, crops that can't be bought (and
-                        therefore have a seed price of 0g) will typically rank higher than seed-buyable crops in the API. This means that the gold per day calculation may appear
-                        inflated for certain crops which are obtained through trading an in-game item more that costs more relative to the seed price of other crops. The model ignores the fact that some crops
-                        are multi-season and strictly adheres to the 28-day formula, rather than computing total growing days across all seasons in which that crop can be harvested.
-                        It should also be noted that the data sourced on this site only counts a crops growing seasons for when placed on the Farm, not anywhere else in the game.
-                        As an example, a pineapple can grow in all seasons if planted on Ginger Island, but the API only lists its growing season as Summer,
-                        which is the case when on the Farm.
+                        therefore have a seed price of 0g) will typically rank higher than crops with buyable seeds. This means that the cost of obtaining the seeds through non-monetary means isn't
+                        accounted for in the final calculation. Secondly, the model ignores the fact that some crops are multi-season and strictly adheres to the 28-day formula, rather than
+                        computing total growing days across all seasons in which that crop can be harvested.
+                        It should also be noted that the data sourced on this site only counts a crop's growing seasons that apply to the Farm, not anywhere else in the game.
+                        For example, a pineapple can grow in all seasons on Ginger Island, but the API only lists its growing season as Summer.
                     </p>
 
                     <h3>Stats</h3>
