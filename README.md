@@ -37,7 +37,7 @@ React (Render static site)  ──HTTPS/JSON──▶  Django REST API (Render w
 
 ## How gold per day is calculated
  
-The project uses the in-game average-gold-per-day formula for a single crop. In practice, this looks like:
+The project uses the in-game average gold per day formula for a single crop. In practice, this looks like:
  
 1. **Max harvests in a 28-day season.** A crop that doesn't regrow is harvested once. A multiharvest crop gets one harvest at its growth time, plus one more for every time its regrow period fits in the remaining days.
 2. **Total growing days** = growth time + (regrow days × (max harvests − 1)).
@@ -128,7 +128,7 @@ GET /api/gold-per-day/?farming_level=1&fertilizer=Deluxe&limit=3
 }
 ```
 
-Here `gold_per_day` accounts for the seed price and for the average price multiplier at the given farming level and fertilizer. A negative value means the crop loses gold. For example, the last crop in the list with these settings, Coffee Bean, comes to −82.0 per day.
+Here `gold_per_day` accounts for the seed price and average price multiplier at the given farming level and fertilizer. A negative value means the crop loses gold. For example, the last crop in the list with these settings, Coffee Bean, comes to −82.0 per day.
 
 ## Running it locally
  
@@ -201,8 +201,9 @@ GitHub Actions runs the same suite against PostgreSQL on every push to `main`.
 - **Secrets** live in the hosts' environment settings and are never committed to the repository.
 
 ## Roadmap
- 
+
 - User accounts and saved farm plans (authenticated POST endpoints)
+- Detail page for individual crops
 - Per-location growing seasons, such as Ginger Island
 - Multi-season harvest modeling
 
