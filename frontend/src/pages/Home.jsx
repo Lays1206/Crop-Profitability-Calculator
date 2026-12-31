@@ -136,7 +136,7 @@ function Home() {
                 </div>
 
                 <h2 className="promo">You can visit the GitHub repo here:</h2>
-                <a href="https://github.com/Lays1206/Crop-Profitability-Calculator" target="_blank"><img className="github-logo" src="/github.png" /></a>
+                <a href="https://github.com/Lays1206/Crop-Profitability-Calculator" target="_blank"><img className="github-logo" src="/github.png" alt="github-logo"/></a>
 
                 <h3>Credits</h3>
                 <ul className="credits">
