@@ -1,7 +1,18 @@
 function Loading() {
     return (
         <>
-            <h3 className="loading">Loading...</h3>
+            <div class="loading">
+                <span>L</span>
+                <span>o</span>
+                <span>a</span>
+                <span>d</span>
+                <span>i</span>
+                <span>n</span>
+                <span>g</span>
+                <span>.</span>
+                <span>.</span>
+                <span>.</span>
+            </div>        
         </>
     )
 }
