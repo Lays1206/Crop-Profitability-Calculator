@@ -41,6 +41,7 @@ jobs:
       - name: Run unit tests
         working-directory: backend
         env:
+          SECRET_KEY: test_key
           DB_NAME: test_db
           DB_USER: postgres
           DB_PASSWORD: postgres
