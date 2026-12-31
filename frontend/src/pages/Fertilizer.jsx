@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react'
 import FertilizerList from '../components/FertilizerList'
 import QualityList from '../components/QualityList'
 import Footer from '../components/Footer'
+import Loading from '../components/Loading'
 import Error from '../components/Error' 
     
 import api from '../api'
@@ -32,7 +33,7 @@ function Fertilizer() {
             </div>
 
             <FertilizerList fertilizers={FERTILIZER_TYPES} />
-            <QualityList qualities={qualityList} />  
+            {qualityList.length === 0 ? <Loading /> : <QualityList qualities={qualityList} />}
             <Footer />
         </>
     ) 

@@ -3,6 +3,7 @@ import { NavLink } from 'react-router'
 
 import CropProfitCard from '../components/CropProfitCard'
 import Footer from '../components/Footer'
+import Loading from '../components/Loading'
 import api from '../api'
 
 function Home() {
@@ -38,11 +39,14 @@ function Home() {
                         <div>
                             <h2 className="home-section">Top 5 Most Profitable Crops</h2>
                             <p>...at farming level 0 and without fertilizer</p>
-                            <ul className="top-5-list">
-                                {topCrops.map((crop, i) =>
-                                    <li key={crop.name}><CropProfitCard crop={crop} index={i} /></li>
-                                )}
-                            </ul>
+                            {topCrops.length === 0 ? <Loading /> :
+                                <ul className="top-5-list">
+                                    {topCrops.map((crop, i) =>
+                                        <li key={crop.name}><CropProfitCard crop={crop} index={i} /></li>
+                                    )}
+                                </ul>
+                            }
+
                         </div>
                 }
 
@@ -56,7 +60,7 @@ function Home() {
                         learn more about endpoints and allowed query parameters.
                     </p>
                     <h3>How It's Built</h3>
-                    
+
                     <p>
                         This is a React application built with the Django REST Framework and a PostgreSQL database on the backend.
                         Profitability (gold per day) for each crop is calculated in the database using query annotations.
@@ -91,7 +95,7 @@ function Home() {
                         inflated for certain crops which are obtained through trading an in-game item more that costs more relative to the seed price of other crops. The model ignores the fact that some crops
                         are multi-season and strictly adheres to the 28-day formula, rather than computing total growing days across all seasons in which that crop can be harvested.
                         It should also be noted that the data sourced on this site only counts a crops growing seasons for when placed on the Farm, not anywhere else in the game.
-                        As an example, a pineapple can grow in all seasons if planted on Ginger Island, but the API only lists its growing season as Summer, 
+                        As an example, a pineapple can grow in all seasons if planted on Ginger Island, but the API only lists its growing season as Summer,
                         which is the case when on the Farm.
                     </p>
 
@@ -123,7 +127,7 @@ function Home() {
                         </div>
                     </div>
 
-                    <p style={{textAlign: "center"}}>
+                    <p style={{ textAlign: "center" }}>
                         To learn more about the site itself, visit the 'About' page!
                     </p>
 
@@ -151,7 +155,7 @@ function Home() {
                         &rarr; <a className="link" href="https://craftpix.net/freebies/free-autumn-pixel-backgrounds-for-game/">Autumn Backgrounds</a>
                     </li>
                 </ul>
-                
+
                 <Footer />
             </div>
         </>

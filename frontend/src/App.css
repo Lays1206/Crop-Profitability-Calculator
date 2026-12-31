@@ -346,6 +346,7 @@ section p {
 
 section img {
     display: block;
+    object-fit: contain;
     flex: 0.55;
     min-width: 0;
     border: 30px solid transparent;
@@ -831,7 +832,7 @@ td {
     }
 
     .github-logo {
-        max-width: 200px;
+        max-width: 15px;
         height: auto
     }
 
@@ -863,6 +864,11 @@ td {
 
     .credits {
         font-size: 0.6rem;
+    }
+
+    .disclaimer {
+        font-size: 0.8rem;
+        border-width: 15px;
     }
 
 
