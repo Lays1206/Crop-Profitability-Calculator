@@ -831,10 +831,11 @@ td {
 
     .promo {
         margin-top: 20px;
+        font-size: 1rem;
     }
 
     .github-logo {
-        max-width: 15px;
+        max-width: 50px;
         height: auto
     }
 
