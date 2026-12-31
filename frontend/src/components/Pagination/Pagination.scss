@@ -1,0 +1,65 @@
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/variables-dark";
+@import "bootstrap/scss/maps";
+@import "bootstrap/scss/mixins";
+
+// Bootstrap CSS variables
+@import "bootstrap/scss/root";
+
+// Scoped pagination styles
+.pagination-component {
+    @import "bootstrap/scss/pagination";
+    @import "bootstrap/scss/helpers/visually-hidden";
+
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    margin-bottom: 0;
+
+    .page-item {
+        margin: 0 2px;
+    }
+
+    .page-link,
+    .page-link:hover,
+    .page-link:focus {
+        border: 1.5px solid #43352c;
+    }
+
+    .page-link {
+        font-size: 1.8rem;
+        color: #ecd09a;
+        background-color: #a47a60;
+        box-shadow: 1px 1px 2px #43352c;
+    }
+
+    .page-link:hover,
+    .page-link:focus {
+        color: #faecc6;
+        background-color: #a47a60;  
+        box-shadow: inset 1px 2px 3px #66462f;
+    }
+
+    .page-item.active .page-link {
+        background-color: #916c55;
+        box-shadow: inset 1px 2px 3px #66462f;
+    }
+
+    .page-item.disabled .page-link {
+        color: rgb(236 208 154 / 0.5);
+        background-color: rgb(164 122 96 / 0.75);
+    }
+
+    .page-item.disabled .page-link:hover {
+        box-shadow: 1px 1px 2px #43352c;
+    }
+
+    @media screen and (width <= 530px) {
+        .page-link {
+            font-size: 1rem;
+        }
+    }
+
+}
+
