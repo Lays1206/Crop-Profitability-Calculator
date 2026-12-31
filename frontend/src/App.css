@@ -880,6 +880,7 @@ td {
 
     section {
         flex-direction: column;
+        align-items: flex-start;
     }
 
     section p {
